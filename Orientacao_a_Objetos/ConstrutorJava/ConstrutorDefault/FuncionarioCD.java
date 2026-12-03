@@ -16,9 +16,8 @@ public class FuncionarioCD{
 		};
 
 	//Outro contrutror 
-		FuncionarioCD(String nome, String cargo){
+		FuncionarioCD(String nome){
 			this.nome = nome;
-			this.cargo = cargo;
 		}	
 	//Acima temos três contrutores, o que caracteriza sobrecarga de contrutores	
 	public static void main(String[] arg) {
