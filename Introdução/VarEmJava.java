@@ -6,9 +6,9 @@ public class VarEmJava {
 		var usuario = new Usuario(); //inferência ao tipo Usupario
 		*/
 
-		var numero = 256; //inferência int
-		byte numero2 = (byte) numero;
-		System.out.printf("Valor do número =  %d%n", numero);
+		var var = 256; //inferência int
+		byte numero2 = (byte) var;
+		System.out.printf("Valor do var =  %d%n", var);
 		System.out.printf("Valor do número2 = %d", numero2);
 
 	}
