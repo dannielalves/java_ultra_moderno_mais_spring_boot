@@ -11,13 +11,17 @@ public class FuncionarioCD{
 			this.idade = idade;
 		};
 
-		//Construtor Defalt
+	//Construtor Defalt
 		FuncionarioCD(){
 		};
 
+	//Outro contrutror 
+		FuncionarioCD(String nome, String cargo){
+			this.nome = nome;
+			this.cargo = cargo;
+		}	
+	//Acima temos três contrutores, o que caracteriza sobrecarga de contrutores	
 	public static void main(String[] arg) {
-
-		
 
 		//Criando um Funcionario com o contrutor Normal (com argumentos)
 		FuncionarioCD funcionario001 = new FuncionarioCD("Romário", "Técnico em TI", 25);
