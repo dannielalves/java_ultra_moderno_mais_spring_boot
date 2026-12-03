@@ -5,9 +5,9 @@ public class Funcionario {
 	int idade;
 
 	//Este é o Contrutor
-	Funcionario(String nome, String cargo, int idade){
+	Funcionario(String nome, String cargoInit, int idade){
 		this.nome = nome; //o this se refere a uma variável membro
-		this.cargo = cargo;
+		cargo = cargoInit; //Se a variavel membro tiver um nome diferente da variavel do construtor, omita o this
 		this.idade = idade;
 	};
 
