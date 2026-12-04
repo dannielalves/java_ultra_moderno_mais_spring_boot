@@ -16,5 +16,9 @@ public class FolhaDePagamento{
 		System.out.println(funcionario.obterInfo());
 		funcionario.aumentarSalario(420);
 		System.out.println(funcionario.obterInfo());
+
+
+		funcionario.alterarQualquerSalario(funcionario, 9845);
+		System.out.println(funcionario.obterInfo());
 	}
 }
