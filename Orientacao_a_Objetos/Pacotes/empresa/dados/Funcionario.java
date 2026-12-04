@@ -24,4 +24,10 @@ public class Funcionario {
 	public void alterarQualquerSalario(Funcionario func, double novoSalario){
 			func.salario = novoSalario;
 	}
+
+	//Sobrecarga de Métodos
+
+	public void aumentarSalario(int porcentagem){
+			salario += salario * porcentagem / 100;
+	}
 }
