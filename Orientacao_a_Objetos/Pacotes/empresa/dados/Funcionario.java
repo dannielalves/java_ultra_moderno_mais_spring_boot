@@ -1,7 +1,7 @@
 package empresa.dados; //Declaração do pacote
 
 public class Funcionario {
-	String nome;
+	public String nome;
 	double salario;
 
 	public Funcionario(String nomeInit, double salarioInit){
