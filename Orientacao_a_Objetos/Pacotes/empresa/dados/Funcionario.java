@@ -12,7 +12,7 @@ public class Funcionario {
 		System.out.println("Salário: "+ salario);
 	};
 
-	public Funcionario(){
+	protected Funcionario(){
 		Funcionario func = new Funcionario("Bruna", 1980);
 	}
 }
