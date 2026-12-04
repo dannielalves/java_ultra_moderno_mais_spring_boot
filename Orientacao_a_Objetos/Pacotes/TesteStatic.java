@@ -8,8 +8,8 @@ public class TesteStatic {
 
 	public static void main(String[] args){
 
-		TesteStatic.exibirValor(10);
-
+		// TesteStatic.exibirValor(10); //Posso chamar o método assim
+		exibirValor(10); //Ou posso chamar assim.
 	}
 }
 
