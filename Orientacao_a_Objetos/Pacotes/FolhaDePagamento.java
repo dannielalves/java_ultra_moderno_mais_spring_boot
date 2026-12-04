@@ -9,6 +9,10 @@ public class FolhaDePagamento{
 		// Funcionario funcionario2 = new Funcionario("Romário Gomes", 19900.00);
 		// System.out.println("Nome: " + funcionario1.nome);
 		// Funcionario funcionario3 = new Funcionario();
-		TestePackage tp = new TestePackage();
+		// TestePackage tp = new TestePackage();
+
+		//Métodos em Java
+		Funcionario funcionario = new Funcionario("Samara", 5000);
+		System.out.println(funcionario.obterInfo());
 	}
 }

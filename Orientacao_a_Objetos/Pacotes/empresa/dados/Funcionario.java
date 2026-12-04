@@ -1,18 +1,17 @@
 package empresa.dados; //Declaração do pacote
 
 public class Funcionario {
-	private String nome;
-	double salario;
+	private String nome; //Encapsulamento usando private
+	private double salario;
 
-	private Funcionario(String nomeInit, double salarioInit){
+	public Funcionario(String nomeInit, double salarioInit){
 		nome = nomeInit;
 		salario = salarioInit;
-
-		System.out.println("Nome: " + nome);
-		System.out.println("Salário: "+ salario);
 	};
 
-	Funcionario(){
-		Funcionario func = new Funcionario("Bruna", 1980);
-	}
+	//Métodos
+
+	public String obterInfo() {
+		return "Nome: " + nome + ", Salário: R$ " + salario;
+	};
 }
