@@ -14,4 +14,8 @@ public class Funcionario {
 	public String obterInfo() {
 		return "Nome: " + nome + ", Salário: R$ " + salario;
 	};
+
+	public void aumentarSalario(double valor){
+		salario += valor;
+	}
 }

@@ -14,5 +14,7 @@ public class FolhaDePagamento{
 		//Métodos em Java
 		Funcionario funcionario = new Funcionario("Samara", 5000);
 		System.out.println(funcionario.obterInfo());
+		funcionario.aumentarSalario(420);
+		System.out.println(funcionario.obterInfo());
 	}
 }
