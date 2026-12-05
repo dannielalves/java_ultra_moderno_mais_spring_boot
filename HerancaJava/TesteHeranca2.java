@@ -8,13 +8,14 @@ class Animal {
 
 class Cachorro extends Animal {
 	//Sobrescrita de método (Method Overriding)
+	@Override
 	public void fazerSom() {		
 		System.out.println("O cachorro late");
 	}
 }
 
 
-public class TesteHeranca2{
+public class TesteAnnotation{
 	public static void main(String[] args){
 
 		Cachorro dog = new Cachorro();
