@@ -1,4 +1,6 @@
 interface Animal {
+	String DESCRICAO = "Animal é um ser vivo importante";
+	public static final String INFO = "Todo Animal tem células"; //O uso de (public static final) fica implícito
 	void fazerSom(); //Método abstrado 
 }
 
@@ -26,6 +28,9 @@ public class TesteInterface{
 
 			Gato gato = new Gato();
 			gato.fazerSom(); //Deve imprimir "O gato faz: Miau Miau!"
+			System.out.println("Descrição Gato: " + gato.DESCRICAO);
+			System.out.println("Info de Gato: " + gato.INFO);
+			System.out.println("Descrição da Interface Animal: " + Animal.DESCRICAO);
 
 }}
 
