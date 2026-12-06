@@ -9,7 +9,7 @@ class ExemploFinal{
 	}
 }
 
-public class TesteFinalKeyword3 {
+public class TesteFinalMetodo {
 	public static void main(String[] args) {
 			ExemploFinal testFinal = new ExemploFinal();
 
