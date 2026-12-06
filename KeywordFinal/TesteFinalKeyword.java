@@ -9,10 +9,10 @@ class ExemploFinal{
 	}
 }
 
-public class TesteFinalKeyword {
+public class TesteFinalKeyword2 {
 	public static void main(String[] args) {
 			ExemploFinal testFinal = new ExemploFinal();
-			
+
 			System.out.println("Valor da constanate: " + testFinal.CODIGO_FIXO);
 			testFinal.meuMetodo();
 	}
