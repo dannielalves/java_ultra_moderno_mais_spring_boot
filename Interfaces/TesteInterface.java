@@ -1,8 +1,15 @@
 interface Animal {
 	String DESCRICAO = "Animal é um ser vivo importante";
-	public static final String INFO = "Todo Animal tem células"; //O uso de (public static final) fica implícito
-	void fazerSom(); //Método abstrado 
+	String INFO = "Todo Animal tem células"; //O uso de (public static final) fica implícito
+	void fazerSom(); //Método abstrado [Mesmo que que não tenha modificador de acesso explicito ele é public]
 }
+
+interface Animal {
+	String DESCRICAO = "Animal é um ser vivo importante";
+	public static final String INFO = "Todo Animal tem células"; //O uso de (public static final) fica implícito
+	public abstract void fazerSom(); //Método abstrado [Mesmo que que não tenha modificador de acesso explicito ele é public]
+}
+
 
 // Classe Cachorro que implementa a interface Animal
 
@@ -20,7 +27,7 @@ class Gato implements Animal {
 	}
 }
 
-public class TesteInterface{
+public class TesteInterface2{
 
 	public static void main(String[] args) {
 			Cachorro cachorro = new Cachorro();
