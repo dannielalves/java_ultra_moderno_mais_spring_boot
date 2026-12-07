@@ -18,7 +18,7 @@ class Caminhao extends Carro {
 	}
 }
 
-public class TestAbstract {
+public class TestAbstract2 {
 	public static void main(String[] args) {
 			CarroF1 carrof1 = new CarroF1();
 			Caminhao caminhao = new Caminhao();
